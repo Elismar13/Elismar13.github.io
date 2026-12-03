@@ -1,0 +1,65 @@
+{
+  "version": 1,
+  "background": {
+    "file": "bg_room.bin",
+    "hash": "0d68a7633703ca73",
+    "size": 16524
+  },
+  "sprites": {
+    "idle": {
+      "file": "sprites/idle.bin",
+      "hash": "769f40087fa2fe14",
+      "size": 4236
+    },
+    "happy_wave": {
+      "file": "sprites/happy_wave.bin",
+      "hash": "c6980931ab29154e",
+      "size": 4236
+    },
+    "sleepy": {
+      "file": "sprites/sleepy.bin",
+      "hash": "6092a7b2d79c9de1",
+      "size": 4236
+    },
+    "side_happy": {
+      "file": "sprites/side_happy.bin",
+      "hash": "15f165af0d9c6c32",
+      "size": 4236
+    },
+    "surprised": {
+      "file": "sprites/surprised.bin",
+      "hash": "fd469975df4014e3",
+      "size": 4236
+    },
+    "thinking": {
+      "file": "sprites/thinking.bin",
+      "hash": "8ab80cf4448aab45",
+      "size": 4236
+    },
+    "calm": {
+      "file": "sprites/calm.bin",
+      "hash": "db0f08dcf430f2a3",
+      "size": 4236
+    },
+    "feliz": {
+      "file": "sprites/feliz.bin",
+      "hash": "72693616e677f544",
+      "size": 4236
+    },
+    "tired": {
+      "file": "sprites/tired.bin",
+      "hash": "eaf3d38b10e5981e",
+      "size": 4236
+    },
+    "triste": {
+      "file": "sprites/triste.bin",
+      "hash": "669cf1659e20eca0",
+      "size": 4236
+    },
+    "confused": {
+      "file": "sprites/confused.bin",
+      "hash": "bb31d182b504d8d0",
+      "size": 4236
+    }
+  }
+}
